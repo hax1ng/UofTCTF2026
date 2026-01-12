@@ -1,0 +1,9 @@
+Total pairs: 635
+=== Simulated Annealing (XYZ data) ===
+Using 7 workers
+
+Batch 0: 312/635 (49.1%) notch=(Z,A) fixed=(J,U)
+Batch 0: 321/635 (50.6%) notch=(B,S) fixed=(A,U)
+Batch 0: 343/635 (54.0%) notch=(C,J) fixed=(N,X)
+Batch 1: 351/635 (55.3%) notch=(V,U) fixed=(P,R)
+Batch 3: best 351/635 (55.3%) (279.5s)

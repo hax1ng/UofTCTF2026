@@ -1,0 +1,46 @@
+=== Constraint-Based Solver ===
+Enforcing self-encryption constraint
+
+Using 7 workers
+
+fixed=(C,U) notch=(V,P): 21/35 (valid: 1)
+Progress: 0/325 fixed pairs, best=21/35 (0.4s)
+fixed=(N,X) notch=(K,U): 23/35 (valid: 1)
+Progress: 10/325 fixed pairs, best=23/35 (2.2s)
+fixed=(G,L) notch=(I,K): 24/35 (valid: 1)
+Progress: 20/325 fixed pairs, best=24/35 (4.3s)
+Progress: 30/325 fixed pairs, best=24/35 (6.3s)
+Progress: 40/325 fixed pairs, best=24/35 (8.5s)
+Progress: 50/325 fixed pairs, best=24/35 (11.2s)
+Progress: 60/325 fixed pairs, best=24/35 (13.6s)
+Progress: 70/325 fixed pairs, best=24/35 (15.8s)
+Progress: 80/325 fixed pairs, best=24/35 (18.5s)
+Progress: 90/325 fixed pairs, best=24/35 (20.8s)
+Progress: 100/325 fixed pairs, best=24/35 (23.3s)
+Progress: 110/325 fixed pairs, best=24/35 (25.4s)
+Progress: 120/325 fixed pairs, best=24/35 (27.3s)
+Progress: 130/325 fixed pairs, best=24/35 (29.5s)
+Progress: 140/325 fixed pairs, best=24/35 (32.1s)
+Progress: 150/325 fixed pairs, best=24/35 (34.0s)
+Progress: 160/325 fixed pairs, best=24/35 (36.0s)
+Progress: 170/325 fixed pairs, best=24/35 (37.8s)
+fixed=(L,T) notch=(B,N): 25/35 (valid: 1)
+Progress: 180/325 fixed pairs, best=25/35 (39.5s)
+fixed=(I,S) notch=(N,V): 26/35 (valid: 1)
+Progress: 190/325 fixed pairs, best=26/35 (42.0s)
+Progress: 200/325 fixed pairs, best=26/35 (44.3s)
+Progress: 210/325 fixed pairs, best=26/35 (46.5s)
+Progress: 220/325 fixed pairs, best=26/35 (48.8s)
+Progress: 230/325 fixed pairs, best=26/35 (50.6s)
+Progress: 240/325 fixed pairs, best=26/35 (52.6s)
+Progress: 250/325 fixed pairs, best=26/35 (54.5s)
+Progress: 260/325 fixed pairs, best=26/35 (56.4s)
+Progress: 270/325 fixed pairs, best=26/35 (58.3s)
+Progress: 280/325 fixed pairs, best=26/35 (60.6s)
+Progress: 290/325 fixed pairs, best=26/35 (62.6s)
+Progress: 300/325 fixed pairs, best=26/35 (64.6s)
+Progress: 310/325 fixed pairs, best=26/35 (67.2s)
+Progress: 320/325 fixed pairs, best=26/35 (69.4s)
+
+=== Final (70.3s) ===
+Best: 26/35

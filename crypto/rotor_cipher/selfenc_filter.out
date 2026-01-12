@@ -1,0 +1,29 @@
+=== Self-Encryption Constraint Search ===
+Using 7 workers
+
+Progress: 0/325 fixed pairs, best=0/35, valid_total=0 (0.0s)
+fixed=(R,S) notch=(P,T): 22/35 (valid configs found: 1)
+fixed=(A,T) notch=(E,X): 23/35 (valid configs found: 1)
+fixed=(D,N) notch=(I,Z): 24/35 (valid configs found: 1)
+Progress: 20/325 fixed pairs, best=24/35, valid_total=6 (1.6s)
+fixed=(Q,U) notch=(J,Q): 25/35 (valid configs found: 1)
+Progress: 40/325 fixed pairs, best=25/35, valid_total=12 (3.4s)
+Progress: 60/325 fixed pairs, best=25/35, valid_total=16 (4.8s)
+Progress: 80/325 fixed pairs, best=25/35, valid_total=18 (5.9s)
+Progress: 100/325 fixed pairs, best=25/35, valid_total=19 (6.6s)
+fixed=(K,O) notch=(B,Z): 26/35 (valid configs found: 1)
+Progress: 120/325 fixed pairs, best=26/35, valid_total=31 (9.0s)
+Progress: 140/325 fixed pairs, best=26/35, valid_total=43 (11.3s)
+fixed=(X,Z) notch=(B,T): 27/35 (valid configs found: 1)
+Progress: 160/325 fixed pairs, best=27/35, valid_total=48 (13.1s)
+Progress: 180/325 fixed pairs, best=27/35, valid_total=52 (14.5s)
+Progress: 200/325 fixed pairs, best=27/35, valid_total=56 (16.0s)
+Progress: 220/325 fixed pairs, best=27/35, valid_total=57 (16.7s)
+Progress: 240/325 fixed pairs, best=27/35, valid_total=61 (17.9s)
+Progress: 260/325 fixed pairs, best=27/35, valid_total=72 (20.5s)
+Progress: 280/325 fixed pairs, best=27/35, valid_total=79 (22.1s)
+Progress: 300/325 fixed pairs, best=27/35, valid_total=82 (23.1s)
+Progress: 320/325 fixed pairs, best=27/35, valid_total=85 (24.5s)
+
+=== Final (24.7s) ===
+Best: 27/35, total valid configs: 85

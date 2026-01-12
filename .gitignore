@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CTF specific - don't commit large binaries
+*.core
+core.*
+
+# Challenge downloads (keep .zip but ignore extracted large files)
+# Uncomment if needed:
+# *.bin
+# *.exe
+# *.elf
+pwn/extended-ebpf/eebpf/initramfs/

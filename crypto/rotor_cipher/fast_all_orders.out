@@ -1,0 +1,12 @@
+Total pairs: 6035
+=== Fast All-Orders Solver ===
+
+Parsed 10 days
+Using 7 workers
+
+fixed=(B,V) notch=(S,J,M): 885/6035 (14.7%)
+Batch 0: best 885/6035 (14.7%) (71.4s)
+fixed=(A,S) notch=(D,J,V): 897/6035 (14.9%)
+fixed=(X,Z) notch=(E,O,I): 907/6035 (15.0%)
+Batch 3: best 907/6035 (15.0%) (285.9s)
+Batch 6: best 907/6035 (15.0%) (520.6s)

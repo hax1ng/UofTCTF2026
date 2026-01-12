@@ -1,0 +1,14 @@
+Day 3: 100 messages, settings=['Y', 'Q', 'B']
+Total pairs: 635 (35 sample + 600 day3)
+=== Systematic Enumeration ===
+Fixed points: C(26,2) = 325
+Notch combos: 26×26 = 676
+Total combos: 219,700
+Using 7 workers
+
+fixed=(E,W) notch=(L,R): 249/635 (39.2%)
+fixed=(E,W) notch=(E,P): 283/635 (44.6%)
+fixed=(E,W) notch=(Z,S): 317/635 (49.9%)
+fixed=(E,W) notch=(C,A): 330/635 (52.0%)
+Progress: 10/325 fixed pairs, best=330/635 (500.3s)
+fixed=(C,W) notch=(U,H): 351/635 (55.3%)

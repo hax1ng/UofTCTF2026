@@ -1,0 +1,8 @@
+Loaded 10 days
+Total pairs: 6000
+Max score: 6035
+=== Fast Combined Solver ===
+Using 7 workers
+Batch 0: 892/6035 (14.8%) notches=(B,F,N) fixed=(I,W)
+Batch 1: 934/6035 (15.5%) notches=(W,L,A) fixed=(K,Z)
+Batch 2: best 934/6035 (15.5%) (417.3s)

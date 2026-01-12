@@ -1,0 +1,11 @@
+Loaded 10 days
+Total messages: 1000 (6000 char pairs)
+Maximum score: 6035
+=== Full Log + Sample Scoring ===
+Using 7 workers
+Batch 0: total=876/6035, sample=3/35 at X@S, Y@Z, fixed=(F,J)
+Batch 0: total=894/6035, sample=2/35 at X@S, Y@W, fixed=(C,I)
+Batch 0: total=924/6035, sample=3/35 at X@C, Y@O, fixed=(A,B)
+Batch 0: total=927/6035, sample=3/35 at X@M, Y@X, fixed=(A,W)
+Batch 1: total=930/6035, sample=0/35 at X@N, Y@S, fixed=(L,T)
+Batch 2: best total=930/6035, sample=0/35 (225.0s)

@@ -1,0 +1,10 @@
+=== Notch Enumeration Search ===
+Z notch fixed at C, searching X and Y notches
+Using 7 workers
+Notch (A,Y): sample=28/35, log=282/6000 fixed=(A,B)
+Notch (U,Y): sample=29/35, log=287/6000 fixed=(P,W)
+Notch (I,M): sample=29/35, log=313/6000 fixed=(T,Z)
+Progress: 0.0%, best sample=29/35, log=313/6000 (30.3s)
+Notch (X,B): sample=30/35, log=252/6000 fixed=(F,L)
+Progress: 5.2%, best sample=30/35, log=252/6000 (182.0s)
+Notch (F,U): sample=30/35, log=272/6000 fixed=(I,Z)

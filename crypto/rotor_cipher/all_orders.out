@@ -1,0 +1,20 @@
+Parsed 10 days
+  Day 0: order=['Y', 'Z', 'X'], 100 messages
+  Day 1: order=['Y', 'Z', 'X'], 100 messages
+  Day 2: order=['Z', 'Y', 'X'], 100 messages
+  Day 3: order=['X', 'Y', 'Z'], 100 messages
+  Day 4: order=['Z', 'X', 'Y'], 100 messages
+  Day 5: order=['X', 'Z', 'Y'], 100 messages
+  Day 6: order=['Z', 'X', 'Y'], 100 messages
+  Day 7: order=['Z', 'Y', 'X'], 100 messages
+  Day 8: order=['Y', 'Z', 'X'], 100 messages
+  Day 9: order=['X', 'Z', 'Y'], 100 messages
+
+Total pairs: 6035
+=== All-Orders Solver ===
+
+Using 7 workers
+
+fixed=(V,Z) notch=(D,Y,X): 839/6035 (13.9%)
+fixed=(V,Z) notch=(S,L,W): 923/6035 (15.3%)
+Batch 0: best 923/6035 (15.3%) (286.5s)

@@ -1,0 +1,10 @@
+Eval set: sample (35) + 100 sampled messages = 635 pairs
+=== Smart Solver ===
+
+Using 7 workers
+
+fixed=(L,X) notch=(T,H,L): 116/635 (18.3%)
+fixed=(L,X) notch=(M,A,E): 121/635 (19.1%)
+Batch 0: best 121/635 (19.1%) (61.9s)
+fixed=(S,T) notch=(J,K,F): 125/635 (19.7%)
+Batch 5: best 125/635 (19.7%) (369.5s)

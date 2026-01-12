@@ -1,0 +1,10 @@
+Loaded 10 days, 1000 messages
+Using first 2 days: 1200 pairs
+=== Weighted Solver (sample*100 + log) ===
+Max score: 4700 (35*100 + 1200)
+Using 7 workers
+Batch 0: 2624/4700 (sample=25/35, log=124/1200) notches=(P,M,V) fixed=(F,L)
+Batch 0: 2684/4700 (sample=25/35, log=184/1200) notches=(T,I,H) fixed=(B,D)
+Batch 0: 2864/4700 (sample=27/35, log=164/1200) notches=(D,K,Z) fixed=(I,M)
+Batch 2: best 2864/4700 (s=27, l=164) (136.0s)
+Batch 4: best 2864/4700 (s=27, l=164) (272.9s)

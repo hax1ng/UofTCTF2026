@@ -1,0 +1,10 @@
+Day 0: 100 messages, order=['Y', 'Z', 'X'], settings=['J', 'L', 'A']
+=== Day 0 Log Scoring (600 pairs) ===
+Using 7 workers
+Batch 0: log=301/600, sample=1/35 notches=(X,O,D) fixed=(C,Z)
+Batch 0: log=305/600, sample=2/35 notches=(M,K,P) fixed=(C,Y)
+Batch 0: log=318/600, sample=3/35 notches=(S,L,C) fixed=(J,L)
+Batch 2: best log=318/600, sample=3/35 (126.6s)
+Batch 3: log=321/600, sample=0/35 notches=(G,L,J) fixed=(F,L)
+Batch 3: log=343/600, sample=0/35 notches=(O,O,H) fixed=(F,M)
+Batch 4: best log=343/600, sample=0/35 (254.1s)
